@@ -1,14 +1,14 @@
 <h1 align="center">Quazi Masudur Rahman</h1>
 
 <p align="center">
-  <b>DevSecOps Engineer · Azure Cloud &amp; Platform Engineering · Backend (Go)</b><br/>
+  <b>AI Full Stack Engineer · DevSecOps · Azure Cloud &amp; Platform Engineering · Backend (Go)</b><br/>
   Dhaka, Bangladesh · working remotely
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/qmranik"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-qmranik-0A66C2?logo=linkedin&logoColor=white"/></a>
   <a href="mailto:qmranik@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-qmranik%40gmail.com-EA4335?logo=gmail&logoColor=white"/></a>
-  <img alt="Open to" src="https://img.shields.io/badge/Open%20to-DevSecOps%20%C2%B7%20Platform%20%C2%B7%20Cloud%20Security-2ea44f"/>
+  <img alt="Open to" src="https://img.shields.io/badge/Open%20to-AI%20Full%20Stack%20Engineer%20%C2%B7%20DevSecOps%20%C2%B7%20Azure%20Cloud%20%26amp%3B%20Platform%20Engineering%20%C2%B7%20Backend%20%28Go%29-2ea44f"/>
 </p>
 
 ---
@@ -65,5 +65,5 @@ Competitive programming roots: [Codeforces](https://codeforces.com/profile/qmr_a
 
 ### Get in touch
 
-Open to DevSecOps, platform engineering and cloud security roles and consulting.
+Open to AI Full Stack Engineer, DevSecOps, Azure Cloud & Platform Engineering and Backend (Go) roles and consulting.
 Best reached on [LinkedIn](https://linkedin.com/in/qmranik) or by [email](mailto:qmranik@gmail.com).
