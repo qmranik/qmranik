@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/qmranik"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-qmranik-0A66C2?logo=linkedin&logoColor=white"/></a>
   <a href="mailto:qmranik@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-qmranik%40gmail.com-EA4335?logo=gmail&logoColor=white"/></a>
-  <img alt="Open to" src="https://img.shields.io/badge/Open%20to-AI%20Full%20Stack%20Engineer%20%C2%B7%20DevSecOps%20%C2%B7%20Azure%20Cloud%20%26amp%3B%20Platform%20Engineering%20%C2%B7%20Backend%20%28Go%29-2ea44f"/>
+  <img alt="Open to" src="https://img.shields.io/badge/Open%20to-AI%20Full%20Stack%20Engineer%20%C2%B7%20DevSecOps%20%C2%B7%20Azure%20Cloud%20%26%20Platform%20Engineering%20%C2%B7%20Backend%20%28Go%29-2ea44f"/>
 </p>
 
 ---
